@@ -1,0 +1,33 @@
+{
+  "site": {
+    "title": "James Digital Media",
+    "handle": "@jamesdigitalmedia",
+    "bio": "Practical everyday tech tips, vetted product finds, and tools featured in my videos.",
+    "avatar": "./assets/maya-wave.png",
+    "avatarAlt": "Maya waving hello for James Digital Media",
+    "youtubeUrl": "https://www.youtube.com/@jamesdigitalmedia",
+    "disclosure": "As an Amazon Associate I earn from qualifying purchases."
+  },
+  "links": [
+    {
+      "id": "finds",
+      "title": "Top Finds & Deals",
+      "description": "Vetted gadgets & gear from my videos",
+      "url": "https://jamesdigitalmedia.com/finds/",
+      "badge": "Featured",
+      "icon": "bag",
+      "featured": true,
+      "enabled": true
+    },
+    {
+      "id": "youtube",
+      "title": "Watch on YouTube",
+      "description": "Quick tech tips & honest reviews",
+      "url": "https://www.youtube.com/@jamesdigitalmedia",
+      "badge": "Videos",
+      "icon": "youtube",
+      "featured": false,
+      "enabled": true
+    }
+  ]
+}

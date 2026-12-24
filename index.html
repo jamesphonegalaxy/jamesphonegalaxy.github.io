@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>James Digital Media — @jamesdigitalmedia</title>
+    <meta
+      name="description"
+      content="Practical everyday tech tips, vetted product finds, and tools featured in my videos."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0b0d12" />
+    <link rel="canonical" href="https://jamesdigitalmedia.com/" />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="James Digital Media" />
+    <meta property="og:title" content="James Digital Media — @jamesdigitalmedia" />
+    <meta
+      property="og:description"
+      content="Practical everyday tech tips, vetted product finds, and tools featured in my videos."
+    />
+    <meta property="og:url" content="https://jamesdigitalmedia.com/" />
+    <meta property="og:image" content="https://jamesdigitalmedia.com/assets/maya-wave.png" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="James Digital Media — @jamesdigitalmedia" />
+    <meta
+      name="twitter:description"
+      content="Practical everyday tech tips, vetted product finds, and tools featured in my videos."
+    />
+    <meta name="twitter:image" content="https://jamesdigitalmedia.com/assets/maya-wave.png" />
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23f59e0b'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-size='24' font-weight='800' fill='%23111318'%3EJDM%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="shell">
+        <div class="avatar-ring">
+          <img
+            id="avatar-img"
+            class="avatar-img"
+            src="./assets/maya-wave.png"
+            alt="Maya waving hello for James Digital Media"
+            width="122"
+            height="122"
+            decoding="async"
+          />
+        </div>
+
+        <h1 class="site-title" id="site-title">James Digital Media</h1>
+        <a
+          id="site-handle"
+          class="site-handle"
+          href="https://www.youtube.com/@jamesdigitalmedia"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          @jamesdigitalmedia
+        </a>
+
+        <p class="site-bio" id="site-bio">
+          Practical everyday tech tips, vetted product finds, and tools featured in my videos.
+        </p>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="shell">
+        <nav class="links-grid" id="links-grid" aria-label="James Digital Media links"></nav>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <a
+          class="footer-yt footer-link"
+          id="footer-yt"
+          href="https://www.youtube.com/@jamesdigitalmedia"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.85 12 9.6 15.6Z"
+            />
+          </svg>
+          <span>youtube.com/@jamesdigitalmedia</span>
+        </a>
+
+        <p class="footer-disclosure" id="disclosure-text">
+          As an Amazon Associate I earn from qualifying purchases.
+        </p>
+        <p class="footer-copy">&copy; 2026 James Digital Media</p>
+      </div>
+    </footer>
+
+    <script>
+      (() => {
+        const gridEl = document.getElementById("links-grid");
+
+        const ICONS = {
+          bag: {
+            fill: false,
+            paths:
+              '<path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>',
+          },
+          youtube: {
+            fill: true,
+            paths:
+              '<path d="M23.5 6.2a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.51A3.02 3.02 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3.02 3.02 0 0 0 2.12 2.14c1.88.51 9.38.51 9.38.51s7.5 0 9.38-.51a3.02 3.02 0 0 0 2.12-2.14A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.85 12 9.6 15.6Z"/>',
+          },
+          book: {
+            fill: false,
+            paths:
+              '<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/>',
+          },
+          wrench: {
+            fill: false,
+            paths:
+              '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+          },
+          mail: {
+            fill: false,
+            paths:
+              '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
+          },
+          link: {
+            fill: false,
+            paths:
+              '<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
+          },
+        };
+
+        function sanitizeUrl(raw) {
+          if (typeof raw !== "string") return "";
+          const trimmed = raw.trim();
+          if (trimmed.startsWith("/") && !trimmed.startsWith("//")) return trimmed;
+          try {
+            const parsed = new URL(trimmed);
+            return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.href : "";
+          } catch {
+            return "";
+          }
+        }
+
+        function createSvg(iconDef, size) {
+          const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+          svg.setAttribute("viewBox", "0 0 24 24");
+          svg.setAttribute("aria-hidden", "true");
+          if (size) {
+            svg.setAttribute("width", String(size));
+            svg.setAttribute("height", String(size));
+          }
+          if (iconDef.fill) {
+            svg.setAttribute("fill", "currentColor");
+          } else {
+            svg.setAttribute("fill", "none");
+            svg.setAttribute("stroke", "currentColor");
+            svg.setAttribute("stroke-width", "2");
+            svg.setAttribute("stroke-linecap", "round");
+            svg.setAttribute("stroke-linejoin", "round");
+          }
+          svg.innerHTML = iconDef.paths;
+          return svg;
+        }
+
+        function renderCard(item) {
+          const href = sanitizeUrl(item.url);
+          if (!href) return null;
+
+          const card = document.createElement("a");
+          card.href = href;
+          const isExternal = /^https?:\/\//i.test(href) && !href.startsWith("https://jamesdigitalmedia.com/");
+          if (isExternal) {
+            card.target = "_blank";
+            card.rel = "noopener noreferrer";
+          }
+          card.className = item.featured ? "link-card link-card--featured" : "link-card";
+
+          const iconWrap = document.createElement("div");
+          const iconKey = (item.icon || "link").toLowerCase();
+          iconWrap.className =
+            iconKey === "youtube" && !item.featured ? "link-icon link-icon--youtube" : "link-icon";
+          iconWrap.appendChild(createSvg(ICONS[iconKey] || ICONS.link));
+          card.appendChild(iconWrap);
+
+          const body = document.createElement("div");
+          body.className = "link-body";
+
+          const titleRow = document.createElement("div");
+          titleRow.className = "link-title-row";
+
+          const title = document.createElement("h2");
+          title.className = "link-title";
+          title.textContent = item.title || "Link";
+          titleRow.appendChild(title);
+
+          if (item.badge) {
+            const badge = document.createElement("span");
+            badge.className = "link-badge";
+            badge.textContent = item.badge;
+            titleRow.appendChild(badge);
+          }
+
+          body.appendChild(titleRow);
+
+          if (item.description) {
+            const desc = document.createElement("p");
+            desc.className = "link-desc";
+            desc.textContent = item.description;
+            body.appendChild(desc);
+          }
+
+          card.appendChild(body);
+
+          const arrow = document.createElement("div");
+          arrow.className = "link-arrow";
+          arrow.appendChild(
+            createSvg({ fill: false, paths: '<path d="M7 17 17 7"/><path d="M7 7h10v10"/>' }, 18)
+          );
+          card.appendChild(arrow);
+
+          return card;
+        }
+
+        async function init() {
+          try {
+            const res = await fetch("./links.json", { cache: "no-store" });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const data = await res.json();
+
+            if (data.site) {
+              if (data.site.title) document.getElementById("site-title").textContent = data.site.title;
+              if (data.site.handle) document.getElementById("site-handle").textContent = data.site.handle;
+              if (data.site.bio) document.getElementById("site-bio").textContent = data.site.bio;
+              if (data.site.avatar && /^(\.\/|\/|https?:\/\/)/i.test(data.site.avatar)) {
+                document.getElementById("avatar-img").src = data.site.avatar;
+              }
+              if (data.site.avatarAlt) {
+                document.getElementById("avatar-img").alt = data.site.avatarAlt;
+              }
+              if (data.site.youtubeUrl) {
+                const ytUrl = sanitizeUrl(data.site.youtubeUrl);
+                if (ytUrl) {
+                  document.getElementById("site-handle").href = ytUrl;
+                  document.getElementById("footer-yt").href = ytUrl;
+                }
+              }
+              if (data.site.disclosure) {
+                document.getElementById("disclosure-text").textContent = data.site.disclosure;
+              }
+            }
+
+            const rawLinks = Array.isArray(data.links) ? data.links : [];
+            const activeLinks = rawLinks
+              .filter((item) => item && item.enabled !== false)
+              .sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)));
+
+            if (activeLinks.length === 0) {
+              gridEl.innerHTML = '<div class="state-box">Links coming soon.</div>';
+              return;
+            }
+
+            const fragment = document.createDocumentFragment();
+            for (const item of activeLinks) {
+              const card = renderCard(item);
+              if (card) fragment.appendChild(card);
+            }
+            gridEl.appendChild(fragment);
+          } catch {
+            gridEl.innerHTML = '<div class="state-box">Unable to load links right now. Please refresh shortly.</div>';
+          }
+        }
+
+        init();
+      })();
+    </script>
+  </body>
+</html>
